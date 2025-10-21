@@ -55,6 +55,9 @@ On 10 cm UAV RGB, we prompt the model with `"tree"` and obtain accurate crown po
 - Handles dense canopy rows and varied illumination well.  
 - **Few large trees** (very broad crowns) are **partially detected or missed**; see Discussion.  
 - False positives were limited with the chosen thresholds and NMS.
+<img width="1990" height="1062" alt="image" src="https://github.com/user-attachments/assets/490df7d1-11b6-4dee-9140-dc51a8da1b39" />
+<img width="1724" height="859" alt="image" src="https://github.com/user-attachments/assets/5054a0e8-b807-4098-8b02-39e881d3f13a" />
+<img width="483" height="790" alt="image" src="https://github.com/user-attachments/assets/896f9dcc-8875-41b6-bfa1-0949b2ba6191" />
 
 ---
 
